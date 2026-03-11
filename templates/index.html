@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RP Restaurant</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#0d0f1a;
+color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:#0b0c13;
+}
+
+.order-btn{
+background:#f4b942;
+border:none;
+padding:8px 15px;
+margin-top:10px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.logo{
+color:#f6b93b;
+font-size:22px;
+font-weight:bold;
+}
+
+.nav-links a{
+margin:0 15px;
+color:white;
+text-decoration:none;
+}
+
+.order-btn{
+background:#f6b93b;
+border:none;
+padding:10px 20px;
+border-radius:20px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+margin-top:40px;
+}
+
+.hero span{
+color:#f6b93b;
+}
+
+/* CATEGORY BUTTONS */
+
+.categories{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-top:30px;
+flex-wrap:wrap;
+}
+
+.categories button{
+background:#1b1e2d;
+border:none;
+padding:10px 20px;
+color:white;
+border-radius:20px;
+cursor:pointer;
+}
+
+.categories .active{
+background:#f6b93b;
+color:black;
+}
+
+/* MENU GRID */
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+gap:25px;
+padding:40px;
+max-width:1100px;
+margin:auto;
+}
+
+/* FOOD CARD */
+
+.card{
+background:#1b1e2d;
+border-radius:12px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+}
+
+.price{
+color:#f6b93b;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+</div>
+
+<footer style="text-align:center;padding:20px;color:#aaa;">
+© 2026 RP Restaurant | Built with AWS & Terraform
+</footer>
+
+</body>
+</html>
+
+<div style="display:flex;justify-content:space-between;padding:20px;background:#081028;">
+<h2 style="color:#f9b233;">RP Restaurant</h2>
+
+<div>
+<a style="margin:10px;color:white;text-decoration:none;">Menu</a>
+<a style="margin:10px;color:white;text-decoration:none;">Orders</a>
+<a style="margin:10px;color:white;text-decoration:none;">About</a>
+<a style="margin:10px;color:white;text-decoration:none;">Contact</a>
+</div>
+
+<button style="background:#f9b233;border:none;padding:10px 20px;">
+Order Now
+</button>
+
+</div>
+
+<h1>RP Restaurant</h1>
+<h3>Vegetarian Delights</h3>
+
+<div class="menu">
+
+<!-- Food Cards -->
+
+<!-- Paneer Butter Masala -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398">
+<div class="card-content">
+<h3>Paneer Butter Masala</h3>
+<p class="price">$160</p>
+</div>
+</div>
+
+<!-- Dal Makhani -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+<div class="card-content">
+<h3>Dal Makhani</h3>
+<p class="price">$140</p>
+</div>
+</div>
+
+<!-- Burger -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<div class="card-content">
+<h3>Burger</h3>
+<p class="price">$110</p>
+</div>
+</div>
+
+<!-- Pizza -->
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e">
+
+<div class="card-content">
+
+<h3>Pizza</h3>
+<p class="price">$135</p>
+
+</div>
+</div>
+
+<!-- Pasta -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb">
+<div class="card-content">
+<h3>Pasta</h3>
+<p class="price">$60</p>
+</div>
+</div>
+
+<!-- Biryani -->
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a">
+
+<div class="card-content">
+
+<h3>Biryani</h3>
+
+<p class="price">$150</p>
+
+<a href="/orders">
+<button class="order-btn">Order</button>
+</a>
+
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
